@@ -1,2 +1,2 @@
 # software_management1
-This project aims to develop a Library management system
+A Library Management System that allows students to search books, issue books, return books, and view borrowing history.
